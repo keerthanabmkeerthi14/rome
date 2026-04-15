@@ -15,4 +15,7 @@ EXPOSE 5000
 
 #run application
 CMD ["python","app.py"]
-
+FROM ubuntu:20.04
+WORKDIR /app
+COPY . .
+CMD ["echo", "Hello from Docker!"]
